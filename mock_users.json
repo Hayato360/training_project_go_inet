@@ -1,0 +1,182 @@
+[
+  {
+    "employee_id": 1001,
+    "name": "John",
+    "lastname": "Smith",
+    "birthday": "1990-05-15",
+    "age": 33,
+    "email": "john.smith@company.com",
+    "tel": "555-0101"
+  },
+  {
+    "employee_id": 1002,
+    "name": "Sarah",
+    "lastname": "Johnson",
+    "birthday": "1988-12-03",
+    "age": 35,
+    "email": "sarah.johnson@company.com",
+    "tel": "555-0102"
+  },
+  {
+    "employee_id": 1003,
+    "name": "Michael",
+    "lastname": "Brown",
+    "birthday": "1992-08-22",
+    "age": 31,
+    "email": "michael.brown@company.com",
+    "tel": "555-0103"
+  },
+  {
+    "employee_id": 1004,
+    "name": "Emily",
+    "lastname": "Davis",
+    "birthday": "1995-03-10",
+    "age": 28,
+    "email": "emily.davis@company.com",
+    "tel": "555-0104"
+  },
+  {
+    "employee_id": 1005,
+    "name": "David",
+    "lastname": "Wilson",
+    "birthday": "1987-11-08",
+    "age": 36,
+    "email": "david.wilson@company.com",
+    "tel": "555-0105"
+  },
+  {
+    "employee_id": 1006,
+    "name": "Jessica",
+    "lastname": "Miller",
+    "birthday": "1993-07-25",
+    "age": 30,
+    "email": "jessica.miller@company.com",
+    "tel": "555-0106"
+  },
+  {
+    "employee_id": 1007,
+    "name": "Christopher",
+    "lastname": "Moore",
+    "birthday": "1989-04-12",
+    "age": 34,
+    "email": "christopher.moore@company.com",
+    "tel": "555-0107"
+  },
+  {
+    "employee_id": 1008,
+    "name": "Ashley",
+    "lastname": "Taylor",
+    "birthday": "1991-09-18",
+    "age": 32,
+    "email": "ashley.taylor@company.com",
+    "tel": "555-0108"
+  },
+  {
+    "employee_id": 1009,
+    "name": "Matthew",
+    "lastname": "Anderson",
+    "birthday": "1986-02-28",
+    "age": 37,
+    "email": "matthew.anderson@company.com",
+    "tel": "555-0109"
+  },
+  {
+    "employee_id": 1010,
+    "name": "Amanda",
+    "lastname": "Thomas",
+    "birthday": "1994-06-14",
+    "age": 29,
+    "email": "amanda.thomas@company.com",
+    "tel": "555-0110"
+  },
+  {
+    "employee_id": 1011,
+    "name": "James",
+    "lastname": "Jackson",
+    "birthday": "1985-01-07",
+    "age": 38,
+    "email": "james.jackson@company.com",
+    "tel": "555-0111"
+  },
+  {
+    "employee_id": 1012,
+    "name": "Stephanie",
+    "lastname": "White",
+    "birthday": "1996-10-30",
+    "age": 27,
+    "email": "stephanie.white@company.com",
+    "tel": "555-0112"
+  },
+  {
+    "employee_id": 1013,
+    "name": "Robert",
+    "lastname": "Harris",
+    "birthday": "1983-12-16",
+    "age": 40,
+    "email": "robert.harris@company.com",
+    "tel": "555-0113"
+  },
+  {
+    "employee_id": 1014,
+    "name": "Michelle",
+    "lastname": "Martin",
+    "birthday": "1990-08-05",
+    "age": 33,
+    "email": "michelle.martin@company.com",
+    "tel": "555-0114"
+  },
+  {
+    "employee_id": 1015,
+    "name": "Daniel",
+    "lastname": "Thompson",
+    "birthday": "1992-03-21",
+    "age": 31,
+    "email": "daniel.thompson@company.com",
+    "tel": "555-0115"
+  },
+  {
+    "employee_id": 1016,
+    "name": "Lauren",
+    "lastname": "Garcia",
+    "birthday": "1988-11-11",
+    "age": 35,
+    "email": "lauren.garcia@company.com",
+    "tel": "555-0116"
+  },
+  {
+    "employee_id": 1017,
+    "name": "Ryan",
+    "lastname": "Martinez",
+    "birthday": "1991-05-09",
+    "age": 32,
+    "email": "ryan.martinez@company.com",
+    "tel": "555-0117"
+  },
+  {
+    "employee_id": 1018,
+    "name": "Nicole",
+    "lastname": "Robinson",
+    "birthday": "1987-07-23",
+    "age": 36,
+    "email": "nicole.robinson@company.com",
+    "tel": "555-0118"
+  },
+  {
+    "employee_id": 1019,
+    "name": "Kevin",
+    "lastname": "Clark",
+    "birthday": "1993-12-01",
+    "age": 30,
+    "email": "kevin.clark@company.com",
+    "tel": "555-0119"
+  },
+  {
+    "employee_id": 1020,
+    "name": "Rachel",
+    "lastname": "Rodriguez",
+    "birthday": "1989-09-27",
+    "age": 34,
+    "email": "rachel.rodriguez@company.com",
+    "tel": "555-0120"
+  }
+]
