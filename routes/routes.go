@@ -22,6 +22,7 @@ func Setup(app *fiber.App) {
 				user.Post("/", middleware, c.AddUser)
 				user.Post("/bulk", middleware, c.BulkAddUsers)
 				user.Get("/", c.GetUsers)
+				user.Get("/search", middleware, c.SearchUsers)
 				user.Get("/generations", middleware, c.UserProcessed)
 				user.Get("/:id", middleware, c.GetUser)
 				user.Put("/:id", middleware, c.UpdateUser)

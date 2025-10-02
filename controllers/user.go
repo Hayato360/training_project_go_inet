@@ -31,6 +31,33 @@ func GetUsers(c *fiber.Ctx) error {
 	return c.Status(200).JSON(users)
 }
 
+func SearchUsers(c *fiber.Ctx) error {
+	db := database.DBConn
+	var users []m.User
+	
+	// รับค่า search จาก query parameter
+	searchTerm := c.Query("search")
+	
+	if searchTerm == "" {
+		return c.Status(400).JSON(fiber.Map{
+			"error": "Search parameter is required",
+		})
+	}
+	
+	// ค้นหาในฟิลด์ employee_id, name, lastname
+	// ใช้ OR condition เพื่อค้นหาในทั้ง 3 ฟิลด์
+	if err := db.Where("employee_id = ? OR name LIKE ? OR lastname LIKE ?", 
+		searchTerm, "%"+searchTerm+"%", "%"+searchTerm+"%").Find(&users).Error; err != nil {
+		return c.Status(503).SendString(err.Error())
+	}
+	
+	return c.Status(200).JSON(fiber.Map{
+		"search_term": searchTerm,
+		"count":       len(users),
+		"data":        users,
+	})
+}
+
 func GetUser(c *fiber.Ctx) error {
 	id := c.Params("id")
 	db := database.DBConn
